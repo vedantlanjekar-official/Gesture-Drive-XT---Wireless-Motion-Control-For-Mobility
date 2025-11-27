@@ -1,5 +1,7 @@
 # Gesture-Controlled Car Project
 
+<img width="1024" height="1024" alt="Logo" src="https://github.com/user-attachments/assets/a9e94f28-cfe3-4671-a60a-88cefc56cdb4" />
+
 A complete wireless gesture-controlled car system using Arduino Nano, ADXL335 accelerometer, NRF24L01 transceivers, and L298N motor driver. Control your car wirelessly by simply tilting the transmitter module in different directions.
 
 ## Table of Contents
